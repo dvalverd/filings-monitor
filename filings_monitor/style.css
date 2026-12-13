@@ -1,0 +1,50 @@
+#MainMenu, header, footer, [data-testid="stToolbar"], [data-testid="stDecoration"] { display: none !important; }
+.block-container { max-width: 1060px; padding-top: 2rem; padding-bottom: 3rem; }
+html, body, .stApp, [class*="css"], [data-testid="stAppViewContainer"], .stMarkdown, label, input, button, p, span, div {
+  font-family: "Times New Roman", Times, serif !important;
+}
+.stApp { background: #FFFFFF; color: #1F2A44; }
+
+.masthead { border-bottom: 2px solid #1F2A44; padding-bottom: 8px; margin-bottom: 18px; }
+.masthead h1 { font-size: 30px; font-weight: 700; margin: 0; padding: 0; color: #1F2A44; line-height: 1.2; }
+.masthead .sub { font-size: 14px; color: #5A6578; margin-top: 3px; }
+
+.kpis { display: flex; border-top: 1px solid #1F2A44; border-bottom: 1px solid #1F2A44; margin: 18px 0 8px; }
+.kpi { flex: 1; padding: 10px 14px; border-right: 1px solid #C9CED8; }
+.kpi:last-child { border-right: none; }
+.kpi .label { font-size: 12.5px; color: #5A6578; }
+.kpi .value { font-size: 24px; font-weight: 700; color: #1F2A44; }
+.kpi .value.small { font-size: 17px; padding-top: 5px; font-weight: 400; }
+
+h2.section { font-size: 19px; font-weight: 700; color: #1F2A44; margin: 30px 0 8px; padding-bottom: 3px; border-bottom: 1px solid #1F2A44; }
+p.hint { font-size: 13.5px; color: #5A6578; margin: 0 0 8px; }
+
+table.grid { width: 100%; border-collapse: collapse; font-size: 15px; color: #1F2A44; }
+table.grid th { background: #1F2A44; color: #FFFFFF; text-align: left; font-weight: 700; padding: 8px 10px; font-size: 14px; }
+table.grid td { padding: 8px 10px; border-bottom: 1px solid #D5D9E1; vertical-align: middle; }
+table.compact td { padding: 6px 10px; font-size: 14.5px; }
+table.compact tr.top td { border-top: 1px solid #9AA3B5; }
+td.grp { vertical-align: top; border-right: 1px solid #D5D9E1; width: 70px; }
+.num { text-align: right !important; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.tick { font-weight: 700; margin-right: 8px; }
+.co { font-size: 13px; color: #5A6578; }
+td.status { font-weight: 700; }
+td.status.clean { font-weight: 400; }
+td.status.failed { color: #8B1A1A; }
+.note { font-size: 14px; color: #2D3748; max-width: 300px; }
+
+tr.aire td { background: #F3F5F9; font-size: 13.5px; line-height: 1.5; color: #2D3748; padding: 8px 12px; }
+.ai-tag { font-weight: 700; font-size: 12.5px; color: #1F2A44; margin-right: 10px; }
+
+.empty { border: 1px solid #C9CED8; padding: 12px; font-size: 13.5px; color: #5A6578; }
+.foot { font-size: 12.5px; color: #5A6578; margin-top: 30px; border-top: 1px solid #C9CED8; padding-top: 8px; }
+
+div[data-testid="stForm"] { border: 1px solid #C9CED8; border-radius: 8px; padding: 10px 14px 4px; background: #FFFFFF; }
+.stTextInput input { border-radius: 8px !important; background: #FFFFFF !important; border: 1px solid #9AA3B5 !important; }
+
+.stFormSubmitButton button, .stDownloadButton button, .stButton button {
+  background: transparent !important; color: #1F2A44 !important; border: 1px solid #1F2A44 !important;
+  border-radius: 8px !important; font-weight: 400 !important; box-shadow: none !important;
+}
+.stFormSubmitButton button:hover, .stDownloadButton button:hover, .stButton button:hover { background: #F3F5F9 !important; border-color: #1F2A44 !important; color: #1F2A44 !important; }
+.stFormSubmitButton button { width: 100%; }
