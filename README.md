@@ -3,7 +3,7 @@
 Filings Monitor pulls quarterly financials from the SEC's EDGAR API, checks them, and shows anything that looks off. It is a smaller, public version of a data pipeline. The point is to catch bad or unusual numbers and reduce time.
 
 Live app: 
-
+<kbd>[ Live Demo — filings-monitor-htmavjnydqj9acfmcbuydb.streamlit.app](https://filings-monitor-htmavjnydqj9acfmcbuydb.streamlit.app)</kbd>
 ## Running it on your computer
 
 You need Python 3.9 or newer.
